@@ -1,0 +1,8 @@
+{
+  "name": "motion-graphics-br",
+  "version": "1.0.0",
+  "description": "Motion graphics em português: escolha um estilo da galeria, responda 5 perguntas e receba o MP4.",
+  "author": { "name": "Felipe Borges" },
+  "homepage": "https://github.com/Felpborges/claude-video",
+  "license": "MIT"
+}

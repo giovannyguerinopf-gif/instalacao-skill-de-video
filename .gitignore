@@ -1,0 +1,19 @@
+# chaves e senhas
+.env
+.env.*
+*.key
+*.pem
+# vídeos renderizados, conferências e estado local
+video-*/out/
+video-*/conf/
+.hyperframes/
+frames/
+# pacotes instalados, modelos de voz e caches
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+*.onnx
+*.bin
+*.plugin
+.DS_Store
